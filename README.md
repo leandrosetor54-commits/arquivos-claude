@@ -1,13 +1,13 @@
 # Arquivos Claude
 
-Repositorio de arquivos e experimentos com o Claude Code.
+Repositório de arquivos e experimentos com o Claude Code.
 
-## O que e isso?
+## O que é isso?
 
-Esta pasta contem arquivos criados e gerenciados com o auxilio do Claude Code, o assistente de IA da Anthropic.
+Esta pasta contém arquivos criados e gerenciados com o auxílio do Claude Code, o assistente de IA da Anthropic.
 
 ## Como usar
 
 1. Abra esta pasta no Claude Code
-2. Descreva o que voce precisa
-3. O Claude ira ajudar a criar, editar e organizar seus arquivos
+2. Descreva o que você precisa
+3. O Claude irá ajudar a criar, editar e organizar seus arquivos
